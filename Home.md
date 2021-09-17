@@ -29,6 +29,12 @@ backend and is compatible with Ignition Edifice.
 
 ### Setup
 
+Install [`RapidJSON`](https://miloyip.github.io/rapidjson/):
+
+```bash
+sudo apt-get update && sudo apt-get install rapidjson-dev -y
+```
+
 Clone the repo and build with:
 
 ```bash
